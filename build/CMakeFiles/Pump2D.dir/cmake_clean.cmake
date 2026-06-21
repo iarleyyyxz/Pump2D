@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/Pump2D.dir/external/glad/src/glad.c.obj"
+  "CMakeFiles/Pump2D.dir/external/glad/src/glad.c.obj.d"
+  "CMakeFiles/Pump2D.dir/external/tinyfiledialogs/tinyfiledialogs.c.obj"
+  "CMakeFiles/Pump2D.dir/external/tinyfiledialogs/tinyfiledialogs.c.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Comp/Sprite.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Comp/Sprite.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Renderer/Framebuffer.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Renderer/Framebuffer.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Renderer/Renderer2D.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Renderer/Renderer2D.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Renderer/Shader.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Renderer/Shader.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Renderer/Texture.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Renderer/Texture.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Renderer/cache/TextureManager.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Renderer/cache/TextureManager.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Scene/Scene.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Scene/Scene.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Ui/AssetBrowserPanel.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Ui/AssetBrowserPanel.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Ui/ImGuiLayer.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Ui/ImGuiLayer.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/Ui/ScenePanel.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/Ui/ScenePanel.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/WIndow/Application.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/WIndow/Application.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/WIndow/Window.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/WIndow/Window.cpp.obj.d"
+  "CMakeFiles/Pump2D.dir/src/main.cpp.obj"
+  "CMakeFiles/Pump2D.dir/src/main.cpp.obj.d"
+  "Pump2D.exe"
+  "Pump2D.exe.manifest"
+  "Pump2D.pdb"
+  "libPump2D.dll.a"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C CXX)
+  include(CMakeFiles/Pump2D.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

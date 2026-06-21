@@ -1,0 +1,266 @@
+[
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Comp\\Sprite.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Comp\\Sprite.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Comp/Sprite.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Comp/Sprite.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Renderer\\Framebuffer.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Renderer\\Framebuffer.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Renderer/Framebuffer.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Renderer/Framebuffer.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Renderer\\Renderer2D.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Renderer\\Renderer2D.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Renderer/Renderer2D.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Renderer/Renderer2D.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Renderer\\Shader.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Renderer\\Shader.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Renderer/Shader.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Renderer/Shader.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Renderer\\Texture.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Renderer\\Texture.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Renderer/Texture.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Renderer/Texture.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Renderer\\cache\\TextureManager.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Renderer\\cache\\TextureManager.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Renderer/cache/TextureManager.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Renderer/cache/TextureManager.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Scene\\Scene.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Scene\\Scene.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Scene/Scene.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Scene/Scene.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Ui\\AssetBrowserPanel.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Ui\\AssetBrowserPanel.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Ui/AssetBrowserPanel.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Ui/AssetBrowserPanel.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Ui\\ImGuiLayer.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Ui\\ImGuiLayer.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Ui/ImGuiLayer.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Ui/ImGuiLayer.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\Ui\\ScenePanel.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\Ui\\ScenePanel.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/Ui/ScenePanel.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/Ui/ScenePanel.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\WIndow\\Application.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\WIndow\\Application.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/WIndow/Application.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/WIndow/Application.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\WIndow\\Window.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\WIndow\\Window.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/WIndow/Window.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/WIndow/Window.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Pump2D.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Pump2D.dir\\src\\main.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\src\\main.cpp",
+  "file": "C:/Users/Iarley/Pump2D/src/main.cpp",
+  "output": "CMakeFiles/Pump2D.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles/Pump2D.dir/includes_C.rsp -g -o CMakeFiles\\Pump2D.dir\\external\\glad\\src\\glad.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glad\\src\\glad.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glad/src/glad.c",
+  "output": "CMakeFiles/Pump2D.dir/external/glad/src/glad.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles/Pump2D.dir/includes_C.rsp -g -o CMakeFiles\\Pump2D.dir\\external\\tinyfiledialogs\\tinyfiledialogs.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\tinyfiledialogs\\tinyfiledialogs.c",
+  "file": "C:/Users/Iarley/Pump2D/external/tinyfiledialogs/tinyfiledialogs.c",
+  "output": "CMakeFiles/Pump2D.dir/external/tinyfiledialogs/tinyfiledialogs.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/imgui",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/imgui.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\imgui.dir\\imgui.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\external\\imgui\\imgui.cpp",
+  "file": "C:/Users/Iarley/Pump2D/external/imgui/imgui.cpp",
+  "output": "external/imgui/CMakeFiles/imgui.dir/imgui.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/imgui",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/imgui.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\imgui.dir\\imgui_demo.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\external\\imgui\\imgui_demo.cpp",
+  "file": "C:/Users/Iarley/Pump2D/external/imgui/imgui_demo.cpp",
+  "output": "external/imgui/CMakeFiles/imgui.dir/imgui_demo.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/imgui",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/imgui.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\imgui.dir\\imgui_draw.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\external\\imgui\\imgui_draw.cpp",
+  "file": "C:/Users/Iarley/Pump2D/external/imgui/imgui_draw.cpp",
+  "output": "external/imgui/CMakeFiles/imgui.dir/imgui_draw.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/imgui",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/imgui.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\imgui.dir\\imgui_tables.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\external\\imgui\\imgui_tables.cpp",
+  "file": "C:/Users/Iarley/Pump2D/external/imgui/imgui_tables.cpp",
+  "output": "external/imgui/CMakeFiles/imgui.dir/imgui_tables.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/imgui",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/imgui.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\imgui.dir\\imgui_widgets.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\external\\imgui\\imgui_widgets.cpp",
+  "file": "C:/Users/Iarley/Pump2D/external/imgui/imgui_widgets.cpp",
+  "output": "external/imgui/CMakeFiles/imgui.dir/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/imgui",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/imgui.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\imgui.dir\\backends\\imgui_impl_glfw.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\external\\imgui\\backends\\imgui_impl_glfw.cpp",
+  "file": "C:/Users/Iarley/Pump2D/external/imgui/backends/imgui_impl_glfw.cpp",
+  "output": "external/imgui/CMakeFiles/imgui.dir/backends/imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/imgui",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/imgui.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\imgui.dir\\backends\\imgui_impl_opengl3.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\external\\imgui\\backends\\imgui_impl_opengl3.cpp",
+  "file": "C:/Users/Iarley/Pump2D/external/imgui/backends/imgui_impl_opengl3.cpp",
+  "output": "external/imgui/CMakeFiles/imgui.dir/backends/imgui_impl_opengl3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\context.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\context.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/context.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/context.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\init.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\init.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/init.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/init.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\input.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\input.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/input.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/input.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\monitor.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\monitor.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/monitor.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\platform.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\platform.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/platform.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/platform.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\vulkan.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\vulkan.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/vulkan.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\window.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\window.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/window.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/window.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\egl_context.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\egl_context.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/egl_context.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\osmesa_context.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\osmesa_context.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/osmesa_context.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\null_init.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\null_init.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/null_init.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\null_monitor.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\null_monitor.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/null_monitor.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\null_window.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\null_window.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/null_window.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\null_joystick.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\null_joystick.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/null_joystick.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\win32_module.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\win32_module.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/win32_module.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\win32_time.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\win32_time.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/win32_time.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\win32_thread.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\win32_thread.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/win32_thread.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\win32_init.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\win32_init.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/win32_init.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\win32_joystick.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\win32_joystick.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/win32_joystick.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\win32_monitor.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\win32_monitor.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/win32_monitor.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\win32_window.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\win32_window.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/win32_window.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glfw/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DUNICODE -D_GLFW_WIN32 -D_UNICODE @CMakeFiles/glfw.dir/includes_C.rsp -g -std=c99 -Wall -o CMakeFiles\\glfw.dir\\wgl_context.c.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glfw\\src\\wgl_context.c",
+  "file": "C:/Users/Iarley/Pump2D/external/glfw/src/wgl_context.c",
+  "output": "external/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj"
+},
+{
+  "directory": "C:/Users/Iarley/Pump2D/build/external/glm/glm",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/glm.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\glm.dir\\detail\\glm.cpp.obj -c C:\\Users\\Iarley\\Pump2D\\external\\glm\\glm\\detail\\glm.cpp",
+  "file": "C:/Users/Iarley/Pump2D/external/glm/glm/detail/glm.cpp",
+  "output": "external/glm/glm/CMakeFiles/glm.dir/detail/glm.cpp.obj"
+}
+]
